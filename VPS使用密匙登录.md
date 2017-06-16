@@ -4,6 +4,7 @@ Welcome to the VPS- wiki!
 ` cd .ssh/ `
 
 ###创建密匙文件
+
 ` ssh-keygen -b 2048 -t rsa `
 
 	-b后面是指定加密后的字符串长度
