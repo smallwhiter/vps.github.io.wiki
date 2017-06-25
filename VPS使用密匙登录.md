@@ -40,12 +40,11 @@
 
 	`vim /etc/ssh/sshd_config`
 
-- 31，32行去掉
-	
-	`RSAAuthentication yes`
- 	
-	`PubkeyAuthentication yes`
-
+- 31，32修改为：
+```	
+RSAAuthentication yes  
+PubkeyAuthentication yes
+```
 - 52行关闭密码登录
 		
 	`PasswordAuthentication no`
