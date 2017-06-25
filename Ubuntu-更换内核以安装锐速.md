@@ -3,9 +3,14 @@
          uname -r
 
 2. 安装新内核(此处内核版本是3.13.0-24-generic，可选择其他）
-
-        sudo apt-get install linux-image-extra-3.13.0-24-generic
-
+- ubuntu14.04
+```        
+sudo apt-get install linux-image-extra-3.13.0-24-generic
+```  
+- ubuntu16.04
+```
+sudo apt-get install linux-image-extra-4.4.0-47-generic
+```
 3. 查看其他内核
 
          dpkg -l|grep linux-image 
