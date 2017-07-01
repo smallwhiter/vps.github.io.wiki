@@ -69,15 +69,15 @@
 
 项目地址：https://github.com/ronggang/transmission-web-control
 
-原项目出现错误，找的备份地址：https://github.com/giveup/transmission-web-control
-
-	wget https://github.com/giveup/transmission-web-control/archive/master.zip
-	unzip master
-	cd transmission-web-control-master/release
-	tar -xzvf transmission-control-full.tar.gz
-        rm -rf /usr/share/transmission/web
-	mv /root/transmission-web-control-master/release/web /usr/share/transmission/web
-	
+原项目出现错误，找的备份地址：https://github.com/giveup/transmission-web-control  
+```
+wget https://github.com/giveup/transmission-web-control/archive/master.zip
+unzip master
+cd transmission-web-control-master/release
+tar -xzvf transmission-control-full.tar.gz
+rm -rf /usr/share/transmission/web
+mv /root/transmission-web-control-master/release/web /usr/share/transmission/web
+```	
 5. 启动transmission
 
 ` sudo service transmission-daemon start `
