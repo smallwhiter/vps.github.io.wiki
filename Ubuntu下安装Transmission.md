@@ -73,11 +73,11 @@
 
 	wget https://github.com/giveup/transmission-web-control/archive/master.zip
 	unzip master
-	cd /transmission-web-control-master/release
+	cd transmission-web-control-master/release
 	tar -xzvf transmission-control-full.tar.gz
+        rm -rf /usr/share/transmission/web
 	mv /root/transmission-web-control-master/release/web /usr/share/transmission/web
-	/usr/share/transmission/web
-
+	
 5. 启动transmission
 
-` sudo service transmission-daemon star `
+` sudo service transmission-daemon start `
